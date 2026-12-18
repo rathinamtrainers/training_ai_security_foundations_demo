@@ -4,3 +4,24 @@ redteam.yaml
 garak_runs/
 __pycache__/
 
+
+# --- RTC BMS: decks and the media made from them ---
+# Built on a machine from files that are committed: the pictures, the slide
+# markdown and the speaker notes. A deck of 50-odd slides is 70-110 MB, git keeps
+# every version for ever, and GitHub refuses any single file over 100 MiB. The
+# finished PDF goes to the training's SharePoint and the video goes to YouTube;
+# neither belongs here. Press the build button to make them again.
+*.pptx
+~$*
+deck.pdf
+slides.pdf
+speaker_notes.pdf
+lesson_[0-9][0-9].pdf
+use_case_[0-9][0-9].pdf
+*-slides.pdf
+*.mp4
+*.mp3
+*.wav
+*.m4a
+audio/
+# --- end RTC BMS ---
